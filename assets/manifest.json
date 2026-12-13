@@ -1,0 +1,520 @@
+{
+  "schema_version": "1.0.0",
+  "bundle_version": "v15.4",
+  "packs": {
+    "boss_real_sfx": {
+      "ares_death": {
+        "path": "sfx/ares_death.ogg",
+        "format": "OGG",
+        "bytes": 17349,
+        "sha256": "76f935bce4dc7c38893a68d21fbfde4b0624c7df5293b00ddf4a7a6ec2162a82"
+      },
+      "ares_spawn": {
+        "path": "sfx/ares_spawn.ogg",
+        "format": "OGG",
+        "bytes": 18508,
+        "sha256": "38587b15f881ac8d40a8b5c4a0fa7474a43c8f821eb95ee38b17199b5f3b14a1"
+      },
+      "avatar_death": {
+        "path": "sfx/avatar_death.ogg",
+        "format": "OGG",
+        "bytes": 18497,
+        "sha256": "0536ded61e9478412f348c45832dbac4c5234b77af36ef6e9aba57ab0c164aab"
+      },
+      "avatar_spawn": {
+        "path": "sfx/avatar_spawn.ogg",
+        "format": "OGG",
+        "bytes": 18592,
+        "sha256": "5c3dcbfac42f12761742c1f1b645feb5c0ec93f3048d1ab062a6f6aee1edb411"
+      },
+      "dog_attack": {
+        "path": "sfx/dog_attack.ogg",
+        "format": "OGG",
+        "bytes": 17641,
+        "sha256": "c52eed46977400c591a57de32316362d57e4437c9f273e1eda4daff045dab6c8"
+      },
+      "dog_death": {
+        "path": "sfx/dog_death.ogg",
+        "format": "OGG",
+        "bytes": 19311,
+        "sha256": "c9cc55fe09d29fc15001af03c3b5a2ae9e893f3de64ae0a17c158ee69bec9dfa"
+      },
+      "dog_p2_laugh": {
+        "path": "sfx/dog_p2_laugh.ogg",
+        "format": "OGG",
+        "bytes": 17051,
+        "sha256": "201fb5609d475f77ad94f9e890667836ce10135947b14c8e1965bf413d9b3f65"
+      },
+      "dog_seg_break1": {
+        "path": "sfx/dog_seg_break1.ogg",
+        "format": "OGG",
+        "bytes": 7809,
+        "sha256": "888a52054a4c43c6a8659bceccefef33d000c4b097c313f43cf021da6cbada29"
+      },
+      "dog_seg_break2": {
+        "path": "sfx/dog_seg_break2.ogg",
+        "format": "OGG",
+        "bytes": 6724,
+        "sha256": "0370426a26292ec75170b6616279ee5a04295669976b7ade7a8acc62fdffd79d"
+      },
+      "dog_spawn": {
+        "path": "sfx/dog_spawn.ogg",
+        "format": "OGG",
+        "bytes": 18972,
+        "sha256": "83d750651c7d4815944715dd48648ff76f7d54f8d64f6a6419bd8ec3f25f299d"
+      },
+      "hc_big_hit": {
+        "path": "sfx/hc_big_hit.ogg",
+        "format": "OGG",
+        "bytes": 15427,
+        "sha256": "a776401a952c86d762012f73b9d4be4ed277ec9cb4e1f7dd4efff7b21aa9743c"
+      },
+      "hc_homerun_impact": {
+        "path": "sfx/hc_homerun_impact.ogg",
+        "format": "OGG",
+        "bytes": 7337,
+        "sha256": "2e214bef13bddf1b86da284bdfcc0cca400ddb162cb71ee53a146fe39a0e9bcf"
+      },
+      "hc_proj_hit": {
+        "path": "sfx/hc_proj_hit.ogg",
+        "format": "OGG",
+        "bytes": 15321,
+        "sha256": "8c871981f52e9c8c9e3ba5c0eccec96c72be6c5bf480b39816387e56c6d327ff"
+      },
+      "hc_shoot": {
+        "path": "sfx/hc_shoot.ogg",
+        "format": "OGG",
+        "bytes": 7965,
+        "sha256": "2369bc27d362fad984c39c958c06d2742b229f8af2f0bd9df6c12272ab823bef"
+      },
+      "hc_small_hit": {
+        "path": "sfx/hc_small_hit.ogg",
+        "format": "OGG",
+        "bytes": 12858,
+        "sha256": "7c16a8781510c54929a8312eb353acecda72292df464794223685adf9958fab2"
+      }
+    },
+    "ares_real_sprites": {
+      "ares_body": {
+        "path": "ares/ares_body.gif",
+        "format": "GIF",
+        "bytes": 121893,
+        "sha256": "4dd288fddc201a37aef9e594111512601d173e60ded05ba9d099c8172426c671"
+      },
+      "ares_energy_katana": {
+        "path": "ares/ares_energy_katana.gif",
+        "format": "GIF",
+        "bytes": 51812,
+        "sha256": "8d7d58b0d7cd56748802370155a91d6d5b16c248980466d390091c0a0c5a2f3e"
+      },
+      "ares_laser_cannon": {
+        "path": "ares/ares_laser_cannon.gif",
+        "format": "GIF",
+        "bytes": 28697,
+        "sha256": "d58e078ed671cc92e6caac888e16ce1efd44d5ce9c996ff5dcce0134d30c70c9"
+      },
+      "ares_plasma_flamethrower": {
+        "path": "ares/ares_plasma_flamethrower.gif",
+        "format": "GIF",
+        "bytes": 27627,
+        "sha256": "21dcb57e0b762448e5798ceb6886bf95b0541e05331c5eed6be3bfa58efe104e"
+      },
+      "ares_pulse_cannon": {
+        "path": "ares/ares_pulse_cannon.gif",
+        "format": "GIF",
+        "bytes": 29293,
+        "sha256": "ee6cbe4a2cdc5f677364ea3f43b63718386edba28652f1d3a7f0cfbeae144969"
+      },
+      "ares_tesla_cannon": {
+        "path": "ares/ares_tesla_cannon.gif",
+        "format": "GIF",
+        "bytes": 37720,
+        "sha256": "988527d8350b6f2b7f0ea26ce189cfd793a59853ea1ca92dc41b6201694b499f"
+      }
+    },
+    "galaxia_sprite": {
+      "galaxia_capricorn": {
+        "path": "weapons/galaxia/galaxia_capricorn.gif",
+        "format": "GIF",
+        "bytes": 21927,
+        "sha256": "b1ab2574e34aff3523e8fcfa96009638586c6f6177cd886800edaa6e545a71b9"
+      }
+    },
+    "avatar_sprite": {
+      "avatar_sprite": {
+        "path": "avatar/avatar_sprite.webp",
+        "format": "WEBP",
+        "bytes": 219248,
+        "sha256": "5f531fb004d5517f27252633be7f17afebde190e08dbb50fd1a26fea4a98c73f"
+      }
+    },
+    "wotg_real_assets": {
+      "arctic_blast": {
+        "path": "avatar/wotg/arctic_blast.png",
+        "format": "PNG",
+        "bytes": 3413,
+        "sha256": "5b820bbf51de023cb3c0855d7e48a2969f303186e5e22c8faa33fead915a1d7d"
+      },
+      "blood_splatter": {
+        "path": "avatar/wotg/blood_splatter.webp",
+        "format": "WEBP",
+        "bytes": 4522,
+        "sha256": "94f8d885110130899e6f709e2c3ad5109d674723554b90dffb718772cd25ffa8"
+      },
+      "comet": {
+        "path": "avatar/wotg/comet.png",
+        "format": "PNG",
+        "bytes": 234,
+        "sha256": "3c698cd47b30d1a658acdc8d75d15815aba7289ba8de47331a0276d22e64956a"
+      },
+      "dead_star": {
+        "path": "avatar/wotg/dead_star.webp",
+        "format": "WEBP",
+        "bytes": 4944,
+        "sha256": "d4d17d3f53c2e2b50a091fba0af8ff6a9d7830b58d1c7f56f66402fa013b25dc"
+      },
+      "disgusting_star": {
+        "path": "avatar/wotg/disgusting_star.webp",
+        "format": "WEBP",
+        "bytes": 4644,
+        "sha256": "76783db310fe6b0c08dd36ccda26bb463d8959d7ab174172f27a74cdc34a17e5"
+      },
+      "fire_noise_a": {
+        "path": "avatar/wotg/fire_noise_a.webp",
+        "format": "WEBP",
+        "bytes": 1222,
+        "sha256": "8feb16f10308cad066f93df5f0fc272f94eb546beebed416bc9335a92d42bc2c"
+      },
+      "four_point_star": {
+        "path": "avatar/wotg/four_point_star.webp",
+        "format": "WEBP",
+        "bytes": 2616,
+        "sha256": "db97c22c1bf1e0b29626ccd47d3031fb5a9a1e3f0f2f20297805032c1c655dba"
+      },
+      "grab_shadow_hand": {
+        "path": "avatar/wotg/grab_shadow_hand.png",
+        "format": "PNG",
+        "bytes": 6892,
+        "sha256": "115e3619b581d0913393e3a3866bf0b4130b1037ffad634caacd102f80d2f294"
+      },
+      "planet_crimson": {
+        "path": "avatar/wotg/planet_crimson.webp",
+        "format": "WEBP",
+        "bytes": 22098,
+        "sha256": "3129cd89aa4f3d9136518add7dbb6672fff0b09caf7dfed87d46f4987232c0c4"
+      },
+      "planet_snow": {
+        "path": "avatar/wotg/planet_snow.webp",
+        "format": "WEBP",
+        "bytes": 18080,
+        "sha256": "d84dc3aca0abbcfaa33407a1f4cff1e43e3384b46d7ff19bef52606b38785e59"
+      },
+      "rift_inner": {
+        "path": "avatar/wotg/rift_inner.webp",
+        "format": "WEBP",
+        "bytes": 7018,
+        "sha256": "a0f5bf9de187be7ac58c1710a5b78b1212e1c0121265b97cd512a3806438651b"
+      },
+      "rubble_crimson": {
+        "path": "avatar/wotg/rubble_crimson.webp",
+        "format": "WEBP",
+        "bytes": 10812,
+        "sha256": "dd79de36fbcccf3e925fb0d18464401a0fd4cb7e3813465b7bb2f6c6e41a6f69"
+      },
+      "rubble_snow": {
+        "path": "avatar/wotg/rubble_snow.webp",
+        "format": "WEBP",
+        "bytes": 10596,
+        "sha256": "6c3e25de3b1c0a2eadc35cc2db7f7b1eeb38a087dd57e641f62dde10a7c564b4"
+      },
+      "snowflake": {
+        "path": "avatar/wotg/snowflake.webp",
+        "format": "WEBP",
+        "bytes": 5116,
+        "sha256": "ec801fc6c6e2e0cf6231254f67a97102da6934a51a9de6853d11f26a8f671b91"
+      },
+      "wavy_noise_b": {
+        "path": "avatar/wotg/wavy_noise_b.webp",
+        "format": "WEBP",
+        "bytes": 1692,
+        "sha256": "59658890b58e49d91422d88bb255d0e0ebcc70db03d503ee03059cce3524291b"
+      }
+    },
+    "dog_infernum_assets": {
+      "accel_burst": {
+        "path": "dog/accel_burst.webp",
+        "format": "WEBP",
+        "bytes": 570,
+        "sha256": "2c763cca74be7866a635d13175fbe9c57ff1897379a60637cd5a845eb21f487c"
+      },
+      "bloom_line": {
+        "path": "dog/bloom_line.webp",
+        "format": "WEBP",
+        "bytes": 256,
+        "sha256": "99afea2742732fb3e945174d64d9ddc54d19a3694323967db4be33a030aa2ba4"
+      },
+      "cracks_noise": {
+        "path": "dog/cracks_noise.webp",
+        "format": "WEBP",
+        "bytes": 4648,
+        "sha256": "d68c3f780cef1c0b5b9e48bf6a969f81d83fa135539cc06e61ef9e19ffea3427"
+      },
+      "death_laser": {
+        "path": "dog/death_laser.webp",
+        "format": "WEBP",
+        "bytes": 104,
+        "sha256": "86a10d66d4f34a30b3bf76f9bab776fa0b73ab603792c9ac452547f6db14e790"
+      },
+      "gleam": {
+        "path": "dog/gleam.webp",
+        "format": "WEBP",
+        "bytes": 1392,
+        "sha256": "91ac5ebeb1fa757a332934c63c7138d0cc3cd732a5822234d2ea91ea757fd303"
+      },
+      "laser_circle": {
+        "path": "dog/laser_circle.webp",
+        "format": "WEBP",
+        "bytes": 988,
+        "sha256": "ed9cf632ec8bb5e390c2603f5e5687cb7660768c64e291f0fe8e6c20cd6f941b"
+      },
+      "p1_body": {
+        "path": "dog/p1_body.webp",
+        "format": "WEBP",
+        "bytes": 1636,
+        "sha256": "29b1e2fad6d0a07b3bc82e0e9e35611e8ed61ba9c1768ce842c3a70936543aa4"
+      },
+      "p1_body_glow": {
+        "path": "dog/p1_body_glow.webp",
+        "format": "WEBP",
+        "bytes": 278,
+        "sha256": "464ecd73090c7ba6c2f95719fd461dc2f0724256b73a80f9f1a52237c66d20fb"
+      },
+      "p1_head": {
+        "path": "dog/p1_head.webp",
+        "format": "WEBP",
+        "bytes": 1240,
+        "sha256": "87252444f042d8d9aed8977c508702ee1cfb04851e9ddfd82e585e32b09130e6"
+      },
+      "p1_head_glow": {
+        "path": "dog/p1_head_glow.webp",
+        "format": "WEBP",
+        "bytes": 314,
+        "sha256": "3ac0b48ebba6e53b0525a8f702ad9b130ad80949b7b5b8c4d63536ff81078e84"
+      },
+      "p1_jaw": {
+        "path": "dog/p1_jaw.webp",
+        "format": "WEBP",
+        "bytes": 418,
+        "sha256": "c3a4f9e3122fd5033785fb6e4efa617ee9544ef4aac4b55cf351bbedaf251969"
+      },
+      "p1_tail": {
+        "path": "dog/p1_tail.webp",
+        "format": "WEBP",
+        "bytes": 1264,
+        "sha256": "36a410783c466ced1611702681a82dd298f2a8908e22bf39b1b546774d2a8d4f"
+      },
+      "p1_tail_glow": {
+        "path": "dog/p1_tail_glow.webp",
+        "format": "WEBP",
+        "bytes": 298,
+        "sha256": "ad8b3ad796d02b451cf937e365b1a6ca0ede62b653ff99dc00c05f067895ae6e"
+      },
+      "p2_body": {
+        "path": "dog/p2_body.webp",
+        "format": "WEBP",
+        "bytes": 1640,
+        "sha256": "2893b0aeedd5a951fa0db9531b2abdaa593bdd77b5905126d6d04ae4c8602861"
+      },
+      "p2_body_glow": {
+        "path": "dog/p2_body_glow.webp",
+        "format": "WEBP",
+        "bytes": 164,
+        "sha256": "05ea2a51a4b38f18b2bb830690f35d5a8df262c66acb45e7407f9a8c256ba223"
+      },
+      "p2_head": {
+        "path": "dog/p2_head.webp",
+        "format": "WEBP",
+        "bytes": 1810,
+        "sha256": "5c8989dd830ba05b85d597274ebaea2b3dd3d791ffd8f5026c94a5202bb03730"
+      },
+      "p2_head_glow": {
+        "path": "dog/p2_head_glow.webp",
+        "format": "WEBP",
+        "bytes": 506,
+        "sha256": "8ee0817d13edf7aead1de2cf0c6c034eddff32b0dbb92fdb3406a5a20122b141"
+      },
+      "p2_jaw": {
+        "path": "dog/p2_jaw.webp",
+        "format": "WEBP",
+        "bytes": 906,
+        "sha256": "c459f49c3a1024dc2b43562626231eb45c205abdf989c725711784cf37cc1243"
+      },
+      "p2_tail": {
+        "path": "dog/p2_tail.webp",
+        "format": "WEBP",
+        "bytes": 1898,
+        "sha256": "a2e0f0d1f057bb103d1b40addd2a8189bfcee7cd3f6f4c81505273b4486f5c80"
+      },
+      "p2_tail_glow": {
+        "path": "dog/p2_tail_glow.webp",
+        "format": "WEBP",
+        "bytes": 804,
+        "sha256": "4b2e88e182201c97ac27aee80140ca4249d5d31552cb2b2d73fae080057c3e96"
+      },
+      "p3_body": {
+        "path": "dog/p3_body.webp",
+        "format": "WEBP",
+        "bytes": 574,
+        "sha256": "c56b49949457f5838a49c2d50486e502529438ac4ba0636b6a897bb1ebf48d64"
+      },
+      "p3_body_glow": {
+        "path": "dog/p3_body_glow.webp",
+        "format": "WEBP",
+        "bytes": 158,
+        "sha256": "62a5011557b4f653b6ac615c29829437e54c86ae2ea0566f8d4706ca89af6fcd"
+      },
+      "p3_head": {
+        "path": "dog/p3_head.webp",
+        "format": "WEBP",
+        "bytes": 910,
+        "sha256": "dd54a96c2f3c8662c5ead09d5bf149a9fe9b8f3744baf7a33e2b19c03c67c0f8"
+      },
+      "p3_head_glow": {
+        "path": "dog/p3_head_glow.webp",
+        "format": "WEBP",
+        "bytes": 372,
+        "sha256": "fb3640abfd4dc8b3e1b7bf22659894e20b4a55f75d4b57af18061a1071f9c78b"
+      },
+      "p3_jaw": {
+        "path": "dog/p3_jaw.webp",
+        "format": "WEBP",
+        "bytes": 296,
+        "sha256": "01cbb82dd2a547af7d1a38d0b990e1cdef04d3b3311a07d62a90f684b1e80789"
+      },
+      "p3_tail": {
+        "path": "dog/p3_tail.webp",
+        "format": "WEBP",
+        "bytes": 894,
+        "sha256": "90de8e6d85d34659eb72de82add4128b029f4d4ec5cf8c449ccd872d33b07c40"
+      },
+      "p3_tail_glow": {
+        "path": "dog/p3_tail_glow.webp",
+        "format": "WEBP",
+        "bytes": 660,
+        "sha256": "099d3e9ec072c28ec2d0e6b1b4f8fa6b4929e93caff5d3f8dceae09d30f59376"
+      },
+      "portal_laser_wall": {
+        "path": "dog/portal_laser_wall.webp",
+        "format": "WEBP",
+        "bytes": 310,
+        "sha256": "236f7423f8f178a9c1ef066cb9675605213fa36e5447c08013a6133f7a3c192b"
+      },
+      "star_proj": {
+        "path": "dog/star_proj.webp",
+        "format": "WEBP",
+        "bytes": 1392,
+        "sha256": "91ac5ebeb1fa757a332934c63c7138d0cc3cd732a5822234d2ea91ea757fd303"
+      },
+      "stars_tex": {
+        "path": "dog/stars_tex.webp",
+        "format": "WEBP",
+        "bytes": 7368,
+        "sha256": "0385f6ab1a83e795d67b03799d41f72d050c0c78b7593a5ce2210efe2d180fb2"
+      },
+      "telegraph_beam": {
+        "path": "dog/telegraph_beam.webp",
+        "format": "WEBP",
+        "bytes": 102,
+        "sha256": "80d006cbc58944fb6d9c73d768fb02d9f438b4bc260eafc354b7fb046e5e310e"
+      },
+      "voronoi_shapes": {
+        "path": "dog/voronoi_shapes.webp",
+        "format": "WEBP",
+        "bytes": 1496,
+        "sha256": "376d2023e82420afb916147c9e7a9aec1856a3bc5fb890b3842c5090c73488d0"
+      }
+    },
+    "holy_collider_assets": {
+      "blade": {
+        "path": "weapons/holy_collider/blade.webp",
+        "format": "WEBP",
+        "bytes": 1476,
+        "sha256": "0e057266d8dd3fe90368ce07dd00b6e40a3654684f216957f519e4ad26dbf97d"
+      },
+      "blade_ghost": {
+        "path": "weapons/holy_collider/blade_ghost.webp",
+        "format": "WEBP",
+        "bytes": 1444,
+        "sha256": "381ae41ca22e14b14ee7769e7d9fcac04602fe2b57caf704a8144bcb54d63348"
+      },
+      "blade_glow": {
+        "path": "weapons/holy_collider/blade_glow.webp",
+        "format": "WEBP",
+        "bytes": 600,
+        "sha256": "c133a4ef3556ad5261247e9e5b88d38394f8c2557a5cf262894a6f892e261684"
+      },
+      "bloom_circle": {
+        "path": "weapons/holy_collider/bloom_circle.webp",
+        "format": "WEBP",
+        "bytes": 376,
+        "sha256": "de6bf7e3e7c3a2e7de7ef5f4af0ee3fb3eb61130b1dcff71be65101d292c9af9"
+      },
+      "bloom_ring": {
+        "path": "weapons/holy_collider/bloom_ring.webp",
+        "format": "WEBP",
+        "bytes": 678,
+        "sha256": "8dbb9d02377978941c019703b91331d149cff6f0d82ba3ece8ac4dd979d4a065"
+      },
+      "comet_sheet": {
+        "path": "weapons/holy_collider/comet_sheet.webp",
+        "format": "WEBP",
+        "bytes": 3670,
+        "sha256": "e472609e25899a4ea1db963daf05fcf8dbf2618209761e5248ee6c89397a984f"
+      },
+      "flame_expl": {
+        "path": "weapons/holy_collider/flame_expl.webp",
+        "format": "WEBP",
+        "bytes": 7256,
+        "sha256": "efd7eb445ee7b0b876df2ea9ae9dfa6cf6becebd919a16a8eb457fe2ac0eac21"
+      },
+      "flare_sheet": {
+        "path": "weapons/holy_collider/flare_sheet.webp",
+        "format": "WEBP",
+        "bytes": 292,
+        "sha256": "968a3d30b65089733db871ec43b1dc7202554235b318116f5769660cf16af2ab"
+      },
+      "glow_spark": {
+        "path": "weapons/holy_collider/glow_spark.webp",
+        "format": "WEBP",
+        "bytes": 900,
+        "sha256": "a3c06456c5f1bf75fa5d3a10227829296cda5b948175cfebf3b9602b84c1bc14"
+      },
+      "large_bloom": {
+        "path": "weapons/holy_collider/large_bloom.webp",
+        "format": "WEBP",
+        "bytes": 3952,
+        "sha256": "1783db0ad11c66399d29036d97352dbeed98821d22d75a7c21e3d03e3345ca4d"
+      },
+      "prov_mark": {
+        "path": "weapons/holy_collider/prov_mark.webp",
+        "format": "WEBP",
+        "bytes": 428,
+        "sha256": "fb7dca433a39c3a7024bcf27076788c31abec76aadc6c65a3614626aa7276d6f"
+      },
+      "shatter_expl": {
+        "path": "weapons/holy_collider/shatter_expl.webp",
+        "format": "WEBP",
+        "bytes": 5864,
+        "sha256": "c8be2654a1563b10ee2c8728a8dadf79ef321fa157e5405d5379f96f361237d2"
+      },
+      "star_proj": {
+        "path": "weapons/holy_collider/star_proj.webp",
+        "format": "WEBP",
+        "bytes": 1392,
+        "sha256": "91ac5ebeb1fa757a332934c63c7138d0cc3cd732a5822234d2ea91ea757fd303"
+      }
+    }
+  },
+  "total_files": 83,
+  "total_bytes": 925472
+}
