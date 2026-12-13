@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "bundle_version": "v15.4",
+  "bundle_version": "v15.5",
   "packs": {
     "boss_real_sfx": {
       "ares_death": {
